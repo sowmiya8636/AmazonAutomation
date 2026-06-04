@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AmazonSportsSuite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="AmazonSportsTests">
+        <classes>
+            <class name="tests.AmazonSearchTest"/>
+        </classes>
+    </test>
+</suite>
